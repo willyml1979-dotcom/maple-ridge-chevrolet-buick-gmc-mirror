@@ -1,7 +1,7 @@
 {
   "dealership": "Maple Ridge Chevrolet Buick Gmc",
-  "generated_at": "2026-12-10T11:54:21",
-  "vehicle_count": 62,
+  "generated_at": "2026-12-10T12:09:59",
+  "vehicle_count": 89,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -102,9 +102,17 @@
       "condition": "used"
     },
     {
-      "name": "New2026 Buick Enclave",
+      "name": "Search",
       "vin": "5GAEVBKS7TJ173578",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/b369c55222b4.html",
+      "condition": "new",
+      "price": 70662.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026 Buick Enclave",
+      "vin": "5GAEVBKS7TJ173578",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/eb3770f8d28f.html",
       "condition": "new"
     },
     {
@@ -124,6 +132,12 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026 Buick Envision",
+      "vin": "LRBFZPR48TD009667",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/ba1328cbe285.html",
+      "condition": "new"
+    },
+    {
       "name": "Search",
       "vin": "1GCUKJED6TZ129227",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/a85d671f207c.html",
@@ -133,6 +147,18 @@
       "name": "Search",
       "vin": "1GCUKJED6TZ129227",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/987c405d86f1.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 Chevrolet Silverado 1500",
+      "vin": "1GCUKJED6TZ129227",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/0548da230a89.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 Chevrolet Silverado 1500",
+      "vin": "3GCUKFE83TG107489",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/dd67be260257.html",
       "condition": "new"
     },
     {
@@ -150,6 +176,18 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026 GMC Acadia",
+      "vin": "1GKENNKSXTJ168962",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/1bc40e2e40f6.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Acadia",
+      "vin": "1GKENTKS5TJ254216",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/430319a732da.html",
+      "condition": "new"
+    },
+    {
       "name": "Search",
       "vin": "1GTP2DEK2T1177531",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/9596b813845d.html",
@@ -158,9 +196,51 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026 GMC Canyon",
+      "vin": "1GTP2DEK2T1177531",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/e9d3c964f1d8.html",
+      "condition": "new"
+    },
+    {
       "name": "Search",
       "vin": "3GTUUGED8TG115486",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/09063628aa05.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 1500",
+      "vin": "3GTUUGED8TG115486",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/64f56d489825.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 1500",
+      "vin": "3GTUUCED0TG349355",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/ece20a9ae5fc.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 1500",
+      "vin": "3GTUUCEDXTG373596",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/ecd87af9939e.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 1500",
+      "vin": "1GTUUEEL7TZ400336",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/437aad4cf4a8.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 1500",
+      "vin": "3GTUUEE86TG392354",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/bb331005fb39.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 1500",
+      "vin": "1GTUUEEL3TZ535412",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/270d984b0b27.html",
       "condition": "new"
     },
     {
@@ -185,6 +265,30 @@
       "name": "Search",
       "vin": "1GT4UWEY6TF149831",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/f653b4250d81.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 3500HD",
+      "vin": "1GT4UWEY6TF149831",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/5facb90645cb.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 3500HD",
+      "vin": "1GT4UWEY1TF148781",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/82ef47fe76da.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Sierra 3500HD",
+      "vin": "1GT4UWEY3TF148913",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/50db70f7b88c.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026 GMC Terrain",
+      "vin": "3GKALZEG6TL400405",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/7631fff76181.html",
       "condition": "new"
     },
     {
@@ -300,10 +404,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2027 Chevrolet Bolt",
-      "vin": "1G1FY6EV5VF118200",
+      "name": "Search",
+      "vin": "1G1FY6EV6VF108498",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/6e6f7762d828.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 44117.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New2027 Chevrolet Bolt",
@@ -318,10 +424,12 @@
       "condition": "new"
     },
     {
-      "name": "New2027 Chevrolet Bolt",
-      "vin": "1G1FY6EV2VF113729",
+      "name": "Search",
+      "vin": "1G1FY6EV6VF108498",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/bfa6b0a1a9c3.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 44117.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New2027 Chevrolet Bolt",
@@ -336,9 +444,17 @@
       "condition": "new"
     },
     {
-      "name": "New2027 Chevrolet Bolt",
-      "vin": "1G1FY6EV5VF118200",
+      "name": "Search",
+      "vin": "1G1FY6EV6VF108498",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/8c3848a938f5.html",
+      "condition": "new",
+      "price": 44117.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Chevrolet Bolt",
+      "vin": "1G1FZ6EV9VF120450",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/298ff9f8c89c.html",
       "condition": "new"
     },
     {
@@ -353,6 +469,12 @@
       "name": "New2027 Chevrolet Corvette",
       "vin": "1G1YE2D31V5600159",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/8c14f25465bb.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 Chevrolet Corvette",
+      "vin": "1G1YA2D54V5101854",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/e5f456b0ac73.html",
       "condition": "new"
     },
     {
@@ -388,10 +510,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2027 Chevrolet Equinox",
-      "vin": "3GNAXPEGXVL127502",
+      "name": "Search",
+      "vin": "3GNAXPEG8VL127059",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/660a65320d93.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 40407.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New2027 Chevrolet Equinox",
@@ -406,9 +530,23 @@
       "condition": "new"
     },
     {
-      "name": "New2027 Chevrolet Equinox",
-      "vin": "3GNAXPEG4VL161130",
+      "name": "Search",
+      "vin": "3GNAXPEG8VL127059",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/32f9ef6c5a8c.html",
+      "condition": "new",
+      "price": 40407.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Chevrolet Equinox",
+      "vin": "3GNAXPEG9VL172124",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/068bdcf51e0a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 Chevrolet Equinox EV",
+      "vin": "3GN7DMRR0VS106628",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/1caf5d31add1.html",
       "condition": "new"
     },
     {
@@ -423,6 +561,42 @@
       "name": "New2027 Chevrolet Traverse",
       "vin": "1GNEVJKS2VJ119401",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/34447e75df09.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 GMC Sierra 1500",
+      "vin": "3GTUUPEM2VG102400",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/3fe5c76768bc.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 GMC Sierra 1500",
+      "vin": "3GTUUPEM4VG111549",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/3bc88f7b239e.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 GMC Sierra 1500",
+      "vin": "3GTUULEM1VG102462",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/0b61c3d3b612.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 GMC Sierra 1500",
+      "vin": "3GTUUKEM0VG112457",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/fa5054a426b3.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 GMC Sierra 1500",
+      "vin": "3GTUULE86VG120653",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/5b2b9277b82c.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027 GMC Sierra 1500",
+      "vin": "3GTUUKEMXVG112160",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/new/dd5f81bd2b1c.html",
       "condition": "new"
     }
   ]
