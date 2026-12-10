@@ -1,10 +1,28 @@
 {
   "dealership": "Maple Ridge Chevrolet Buick Gmc",
-  "generated_at": "2026-11-18T19:15:37",
-  "vehicle_count": 58,
+  "generated_at": "2026-12-10T11:54:21",
+  "vehicle_count": 62,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Used2025 Buick Enclave",
+      "vin": "5GAEVBRSXSJ131944",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/used/71cc7b01d339.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2025 Buick Enclave",
+      "vin": "5GAEVBRS3SJ200862",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/used/04237dc906fa.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2025 Buick Envista",
+      "vin": "KL47LCE28SB048686",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/used/1bf98e02fa2d.html",
+      "condition": "used"
+    },
     {
       "name": "Used2025 Chevrolet Equinox",
       "vin": "3GNAXPEG1SL291491",
@@ -45,6 +63,12 @@
       "name": "Used2026 Chevrolet Corvette",
       "vin": "1G1YA2D40T5103198",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/used/e53677cd6378.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2026 Ford Mustang Mach-E",
+      "vin": "3FMTK3SU6TMA05337",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chevrolet-buick-gmc-mirror/used/7fdfa386b864.html",
       "condition": "used"
     },
     {
